@@ -32,6 +32,7 @@ Solutions are automatically formatted and synced to this repository upon passing
 | [0518-coin-change-ii](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0518-coin-change-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0704-binary-search) |
+| [0740-delete-and-earn](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0740-delete-and-earn) |
 | [1049-last-stone-weight-ii](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/1049-last-stone-weight-ii) |
 | [3381-maximum-subarray-sum-with-length-divisible-by-k](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/3381-maximum-subarray-sum-with-length-divisible-by-k) |
 ## Binary Search
@@ -62,6 +63,7 @@ Solutions are automatically formatted and synced to this repository upon passing
 | [0347-top-k-frequent-elements](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0387-first-unique-character-in-a-string](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0560-subarray-sum-equals-k](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0560-subarray-sum-equals-k) |
+| [0740-delete-and-earn](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0740-delete-and-earn) |
 | [3381-maximum-subarray-sum-with-length-divisible-by-k](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/3381-maximum-subarray-sum-with-length-divisible-by-k) |
 ## Prefix Sum
 |  |
@@ -99,6 +101,7 @@ Solutions are automatically formatted and synced to this repository upon passing
 | [0354-russian-doll-envelopes](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0354-russian-doll-envelopes) |
 | [0416-partition-equal-subset-sum](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0416-partition-equal-subset-sum) |
 | [0518-coin-change-ii](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0518-coin-change-ii) |
+| [0740-delete-and-earn](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0740-delete-and-earn) |
 | [1049-last-stone-weight-ii](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/1049-last-stone-weight-ii) |
 ## Math
 |  |
