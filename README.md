@@ -79,6 +79,7 @@ Solutions are automatically formatted and synced to this repository upon passing
 | [0125-valid-palindrome](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0387-first-unique-character-in-a-string) |
+| [1143-longest-common-subsequence](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/1143-longest-common-subsequence) |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 ## Sliding Window
 |  |
@@ -103,6 +104,7 @@ Solutions are automatically formatted and synced to this repository upon passing
 | [0518-coin-change-ii](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0518-coin-change-ii) |
 | [0740-delete-and-earn](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0740-delete-and-earn) |
 | [1049-last-stone-weight-ii](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/1049-last-stone-weight-ii) |
+| [1143-longest-common-subsequence](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/1143-longest-common-subsequence) |
 ## Math
 |  |
 | ------- |
@@ -200,4 +202,8 @@ Solutions are automatically formatted and synced to this repository upon passing
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0300-longest-increasing-subsequence) |
 | [0354-russian-doll-envelopes](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0354-russian-doll-envelopes) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
