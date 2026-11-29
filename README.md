@@ -19,6 +19,7 @@ Solutions are automatically formatted and synced to this repository upon passing
 | [0011-container-with-most-water](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0011-container-with-most-water) |
 | [0049-group-anagrams](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0053-maximum-subarray) |
+| [0063-unique-paths-ii](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0064-minimum-path-sum) |
 | [0075-sort-colors](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0075-sort-colors) |
 | [0189-rotate-array](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0189-rotate-array) |
@@ -98,6 +99,7 @@ Solutions are automatically formatted and synced to this repository upon passing
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0053-maximum-subarray) |
+| [0063-unique-paths-ii](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0064-minimum-path-sum) |
 | [0072-edit-distance](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0072-edit-distance) |
 | [0198-house-robber](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0198-house-robber) |
@@ -215,5 +217,6 @@ Solutions are automatically formatted and synced to this repository upon passing
 ## Matrix
 |  |
 | ------- |
+| [0063-unique-paths-ii](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0064-minimum-path-sum) |
 <!---LeetCode Topics End-->
