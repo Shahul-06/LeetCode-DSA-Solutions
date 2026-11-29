@@ -76,6 +76,7 @@ Solutions are automatically formatted and synced to this repository upon passing
 | [0003-longest-substring-without-repeating-characters](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0049-group-anagrams) |
+| [0072-edit-distance](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0072-edit-distance) |
 | [0125-valid-palindrome](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0387-first-unique-character-in-a-string) |
@@ -95,6 +96,7 @@ Solutions are automatically formatted and synced to this repository upon passing
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0053-maximum-subarray) |
+| [0072-edit-distance](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0072-edit-distance) |
 | [0198-house-robber](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0198-house-robber) |
 | [0279-perfect-squares](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0279-perfect-squares) |
 | [0300-longest-increasing-subsequence](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0300-longest-increasing-subsequence) |
