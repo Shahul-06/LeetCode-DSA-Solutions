@@ -73,6 +73,7 @@ Solutions are automatically formatted and synced to this repository upon passing
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0560-subarray-sum-equals-k) |
+| [1871-jump-game-vii](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/1871-jump-game-vii) |
 | [3381-maximum-subarray-sum-with-length-divisible-by-k](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/3381-maximum-subarray-sum-with-length-divisible-by-k) |
 ## String
 |  |
@@ -86,6 +87,7 @@ Solutions are automatically formatted and synced to this repository upon passing
 | [0387-first-unique-character-in-a-string](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0516-longest-palindromic-subsequence](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0516-longest-palindromic-subsequence) |
 | [1143-longest-common-subsequence](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/1143-longest-common-subsequence) |
+| [1871-jump-game-vii](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/1871-jump-game-vii) |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 ## Sliding Window
 |  |
@@ -93,6 +95,7 @@ Solutions are automatically formatted and synced to this repository upon passing
 | [0003-longest-substring-without-repeating-characters](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0239-sliding-window-maximum](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0239-sliding-window-maximum) |
 | [1425-constrained-subsequence-sum](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/1425-constrained-subsequence-sum) |
+| [1871-jump-game-vii](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/1871-jump-game-vii) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -118,6 +121,7 @@ Solutions are automatically formatted and synced to this repository upon passing
 | [1143-longest-common-subsequence](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/1143-longest-common-subsequence) |
 | [1425-constrained-subsequence-sum](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/1425-constrained-subsequence-sum) |
 | [1696-jump-game-vi](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/1696-jump-game-vi) |
+| [1871-jump-game-vii](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/1871-jump-game-vii) |
 ## Math
 |  |
 | ------- |
