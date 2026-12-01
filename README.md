@@ -36,6 +36,7 @@ Solutions are automatically formatted and synced to this repository upon passing
 | [0704-binary-search](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0704-binary-search) |
 | [0740-delete-and-earn](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0740-delete-and-earn) |
 | [1049-last-stone-weight-ii](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/1049-last-stone-weight-ii) |
+| [1425-constrained-subsequence-sum](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/1425-constrained-subsequence-sum) |
 | [1696-jump-game-vi](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/1696-jump-game-vi) |
 | [3381-maximum-subarray-sum-with-length-divisible-by-k](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/3381-maximum-subarray-sum-with-length-divisible-by-k) |
 ## Binary Search
@@ -91,6 +92,7 @@ Solutions are automatically formatted and synced to this repository upon passing
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0239-sliding-window-maximum](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0239-sliding-window-maximum) |
+| [1425-constrained-subsequence-sum](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/1425-constrained-subsequence-sum) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -114,6 +116,7 @@ Solutions are automatically formatted and synced to this repository upon passing
 | [0740-delete-and-earn](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0740-delete-and-earn) |
 | [1049-last-stone-weight-ii](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/1049-last-stone-weight-ii) |
 | [1143-longest-common-subsequence](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/1143-longest-common-subsequence) |
+| [1425-constrained-subsequence-sum](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/1425-constrained-subsequence-sum) |
 | [1696-jump-game-vi](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/1696-jump-game-vi) |
 ## Math
 |  |
@@ -141,6 +144,7 @@ Solutions are automatically formatted and synced to this repository upon passing
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0239-sliding-window-maximum) |
 | [0347-top-k-frequent-elements](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0347-top-k-frequent-elements) |
+| [1425-constrained-subsequence-sum](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/1425-constrained-subsequence-sum) |
 | [1696-jump-game-vi](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/1696-jump-game-vi) |
 ## Bucket Sort
 |  |
@@ -168,6 +172,7 @@ Solutions are automatically formatted and synced to this repository upon passing
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0239-sliding-window-maximum) |
 | [0387-first-unique-character-in-a-string](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0387-first-unique-character-in-a-string) |
+| [1425-constrained-subsequence-sum](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/1425-constrained-subsequence-sum) |
 | [1696-jump-game-vi](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/1696-jump-game-vi) |
 ## Monotonic Stack
 |  |
@@ -177,6 +182,7 @@ Solutions are automatically formatted and synced to this repository upon passing
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0239-sliding-window-maximum) |
+| [1425-constrained-subsequence-sum](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/1425-constrained-subsequence-sum) |
 | [1696-jump-game-vi](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/1696-jump-game-vi) |
 ## Range Minimum/Maximum Query
 |  |
