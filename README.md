@@ -35,6 +35,7 @@ Solutions are automatically formatted and synced to this repository upon passing
 | [0560-subarray-sum-equals-k](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0704-binary-search) |
 | [0740-delete-and-earn](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0740-delete-and-earn) |
+| [1043-partition-array-for-maximum-sum](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/1043-partition-array-for-maximum-sum) |
 | [1049-last-stone-weight-ii](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/1049-last-stone-weight-ii) |
 | [1425-constrained-subsequence-sum](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/1425-constrained-subsequence-sum) |
 | [1696-jump-game-vi](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/1696-jump-game-vi) |
@@ -117,6 +118,7 @@ Solutions are automatically formatted and synced to this repository upon passing
 | [0516-longest-palindromic-subsequence](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0516-longest-palindromic-subsequence) |
 | [0518-coin-change-ii](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0518-coin-change-ii) |
 | [0740-delete-and-earn](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0740-delete-and-earn) |
+| [1043-partition-array-for-maximum-sum](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/1043-partition-array-for-maximum-sum) |
 | [1049-last-stone-weight-ii](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/1049-last-stone-weight-ii) |
 | [1143-longest-common-subsequence](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/1143-longest-common-subsequence) |
 | [1425-constrained-subsequence-sum](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/1425-constrained-subsequence-sum) |
