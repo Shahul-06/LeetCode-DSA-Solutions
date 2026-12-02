@@ -39,6 +39,7 @@ Solutions are automatically formatted and synced to this repository upon passing
 | [0704-binary-search](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0704-binary-search) |
 | [0740-delete-and-earn](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0740-delete-and-earn) |
 | [0881-boats-to-save-people](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0881-boats-to-save-people) |
+| [1029-two-city-scheduling](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/1029-two-city-scheduling) |
 | [1043-partition-array-for-maximum-sum](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/1043-partition-array-for-maximum-sum) |
 | [1049-last-stone-weight-ii](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/1049-last-stone-weight-ii) |
 | [1425-constrained-subsequence-sum](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/1425-constrained-subsequence-sum) |
@@ -68,6 +69,7 @@ Solutions are automatically formatted and synced to this repository upon passing
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0455-assign-cookies](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0455-assign-cookies) |
 | [0881-boats-to-save-people](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0881-boats-to-save-people) |
+| [1029-two-city-scheduling](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/1029-two-city-scheduling) |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 ## Hash Table
 |  |
@@ -151,6 +153,7 @@ Solutions are automatically formatted and synced to this repository upon passing
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0455-assign-cookies](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0455-assign-cookies) |
 | [0881-boats-to-save-people](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0881-boats-to-save-people) |
+| [1029-two-city-scheduling](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/1029-two-city-scheduling) |
 ## Stack
 |  |
 | ------- |
@@ -256,4 +259,12 @@ Solutions are automatically formatted and synced to this repository upon passing
 |  |
 | ------- |
 | [0881-boats-to-save-people](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0881-boats-to-save-people) |
+## Hungarian Algorithm
+|  |
+| ------- |
+| [1029-two-city-scheduling](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/1029-two-city-scheduling) |
+## Successive Shortest Path Algorithm
+|  |
+| ------- |
+| [1029-two-city-scheduling](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/1029-two-city-scheduling) |
 <!---LeetCode Topics End-->
