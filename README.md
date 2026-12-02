@@ -38,6 +38,7 @@ Solutions are automatically formatted and synced to this repository upon passing
 | [0560-subarray-sum-equals-k](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0704-binary-search) |
 | [0740-delete-and-earn](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0740-delete-and-earn) |
+| [0881-boats-to-save-people](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0881-boats-to-save-people) |
 | [1043-partition-array-for-maximum-sum](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/1043-partition-array-for-maximum-sum) |
 | [1049-last-stone-weight-ii](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/1049-last-stone-weight-ii) |
 | [1425-constrained-subsequence-sum](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/1425-constrained-subsequence-sum) |
@@ -58,6 +59,7 @@ Solutions are automatically formatted and synced to this repository upon passing
 | [0189-rotate-array](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0189-rotate-array) |
 | [0344-reverse-string](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0344-reverse-string) |
 | [0455-assign-cookies](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0455-assign-cookies) |
+| [0881-boats-to-save-people](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0881-boats-to-save-people) |
 ## Greedy
 |  |
 | ------- |
@@ -65,6 +67,7 @@ Solutions are automatically formatted and synced to this repository upon passing
 | [0435-non-overlapping-intervals](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0455-assign-cookies](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0455-assign-cookies) |
+| [0881-boats-to-save-people](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0881-boats-to-save-people) |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 ## Hash Table
 |  |
@@ -147,6 +150,7 @@ Solutions are automatically formatted and synced to this repository upon passing
 | [0435-non-overlapping-intervals](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0455-assign-cookies](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0455-assign-cookies) |
+| [0881-boats-to-save-people](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0881-boats-to-save-people) |
 ## Stack
 |  |
 | ------- |
@@ -248,4 +252,8 @@ Solutions are automatically formatted and synced to this repository upon passing
 | ------- |
 | [0063-unique-paths-ii](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0064-minimum-path-sum) |
+## Timsort
+|  |
+| ------- |
+| [0881-boats-to-save-people](https://github.com/Shahul-06/LeetCode-DSA-Solutions/tree/master/0881-boats-to-save-people) |
 <!---LeetCode Topics End-->
